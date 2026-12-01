@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Participar — Identidades</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <a class="marca" href="index.html">Identidades<span> / DERIVA DE PERCEPCIONES</span></a>
+    <nav class="navegacion" aria-label="Navegación principal">
+      <a class="nav-enlace" href="index.html">Inicio</a><a class="nav-enlace" href="recorrido.html">El recorrido</a><a class="nav-enlace" href="video.html">Las interpretaciones</a><a class="nav-enlace activo" href="participar.html">Participar</a>
+    </nav>
+  </header>
+  <main>
+    <section class="encabezado-pagina">
+      <p class="eyebrow">04 / PARTICIPACIÓN</p><h1>LOS<br><span>OTROS</span></h1>
+      <p class="bajada">Una misma persona. Diferentes imaginarios.</p>
+    </section>
+    <section class="seccion participar-intro">
+      <p>Ahora te proponemos participar. A partir de los datos y retratos de las cinco personas que encontramos durante la deriva, imaginá quiénes podrían ser.</p>
+      <p>¿Cómo te las imaginás? ¿Qué personalidad creés que tienen? ¿Qué intereses, costumbres o historias les atribuirías?</p>
+      <p>No hay respuestas correctas. Nos interesa conocer las imágenes que construís a partir de lo poco que sabés.</p>
+    </section>
+    <section class="seccion personas-participar" id="personas">
+      <p class="numero-seccion">ELEGÍ UNA PERSONA / 05</p>
+      <div class="personas-grid">
+        <article class="persona-card" data-persona="persona1">
+          <div class="persona-imagen"><img src="img/retrato1.jpg" alt="Retrato de Persona 01"></div><div class="persona-datos"><span class="persona-numero">01</span><h2>Amalia</h2><p>37 años · Enfermera</p></div>
+          <form class="opinion-form" data-persona="persona1"><label for="opinion-persona1">¿Cómo te imaginás a esta persona?</label><textarea id="opinion-persona1" name="opinion" rows="4" placeholder="Imaginá su personalidad, sus intereses, su vida..." required></textarea><button class="boton" type="submit">Enviar interpretación ↗</button><p class="form-mensaje" aria-live="polite"></p></form>
+          <div class="resultados-persona" hidden><section class="nuestra-imaginacion"><h3>Nuestra imaginación</h3><p class="texto-autoras">[Escribir acá la interpretación creada por el grupo para esta persona.]</p></section><section class="otras-interpretaciones"><h3>Otras interpretaciones</h3><div class="lista-opiniones"></div></section></div>
+        </article>
+        <article class="persona-card" data-persona="persona2">
+          <div class="persona-imagen"><img src="img/retrato2.jpg" alt="Retrato de Persona 02"></div><div class="persona-datos"><span class="persona-numero">02</span><h2>Maite</h2><p>19 años · Estudiante de teatro</p></div>
+          <form class="opinion-form" data-persona="persona2"><label for="opinion-persona2">¿Cómo te imaginás a esta persona?</label><textarea id="opinion-persona2" name="opinion" rows="4" placeholder="Imaginá su personalidad, sus intereses, su vida..." required></textarea><button class="boton" type="submit">Enviar interpretación ↗</button><p class="form-mensaje" aria-live="polite"></p></form>
+          <div class="resultados-persona" hidden><section class="nuestra-imaginacion"><h3>Nuestra imaginación</h3><p class="texto-autoras">[Escribir acá la interpretación creada por el grupo para esta persona.]</p></section><section class="otras-interpretaciones"><h3>Otras interpretaciones</h3><div class="lista-opiniones"></div></section></div>
+        </article>
+        <article class="persona-card" data-persona="persona3">
+          <div class="persona-imagen"><img src="img/retrato3.jpg" alt="Retrato de Persona 03"></div><div class="persona-datos"><span class="persona-numero">03</span><h2>Facundo</h2><p>28 años · DJ</p></div>
+          <form class="opinion-form" data-persona="persona3"><label for="opinion-persona3">¿Cómo te imaginás a esta persona?</label><textarea id="opinion-persona3" name="opinion" rows="4" placeholder="Imaginá su personalidad, sus intereses, su vida..." required></textarea><button class="boton" type="submit">Enviar interpretación ↗</button><p class="form-mensaje" aria-live="polite"></p></form>
+          <div class="resultados-persona" hidden><section class="nuestra-imaginacion"><h3>Nuestra imaginación</h3><p class="texto-autoras">[Escribir acá la interpretación creada por el grupo para esta persona.]</p></section><section class="otras-interpretaciones"><h3>Otras interpretaciones</h3><div class="lista-opiniones"></div></section></div>
+        </article>
+        <article class="persona-card" data-persona="persona4">
+          <div class="persona-imagen"><img src="img/retrato4.jpg" alt="Retrato de Persona 04"></div><div class="persona-datos"><span class="persona-numero">04</span><h2>Ana Maria</h2><p>64 años · Ama de casa</p></div>
+          <form class="opinion-form" data-persona="persona4"><label for="opinion-persona4">¿Cómo te imaginás a esta persona?</label><textarea id="opinion-persona4" name="opinion" rows="4" placeholder="Imaginá su personalidad, sus intereses, su vida..." required></textarea><button class="boton" type="submit">Enviar interpretación ↗</button><p class="form-mensaje" aria-live="polite"></p></form>
+          <div class="resultados-persona" hidden><section class="nuestra-imaginacion"><h3>Nuestra imaginación</h3><p class="texto-autoras">[Escribir acá la interpretación creada por el grupo para esta persona.]</p></section><section class="otras-interpretaciones"><h3>Otras interpretaciones</h3><div class="lista-opiniones"></div></section></div>
+        </article>
+        <article class="persona-card" data-persona="persona5">
+          <div class="persona-imagen"><img src="img/retrato5.jpg" alt="Retrato de Persona 05"></div><div class="persona-datos"><span class="persona-numero">05</span><h2>Marcelo</h2><p>58 años · Atiende una libreria</p></div>
+          <form class="opinion-form" data-persona="persona5"><label for="opinion-persona5">¿Cómo te imaginás a esta persona?</label><textarea id="opinion-persona5" name="opinion" rows="4" placeholder="Imaginá su personalidad, sus intereses, su vida..." required></textarea><button class="boton" type="submit">Enviar interpretación ↗</button><p class="form-mensaje" aria-live="polite"></p></form>
+          <div class="resultados-persona" hidden><section class="nuestra-imaginacion"><h3>Nuestra imaginación</h3><p class="texto-autoras">[Escribir acá la interpretación creada por el grupo para esta persona.]</p></section><section class="otras-interpretaciones"><h3>Otras interpretaciones</h3><div class="lista-opiniones"></div></section></div>
+        </article>
+      </div>
+      <p class="aviso-participacion">Al enviar tu interpretación, se habilitan la interpretación del grupo y las demás opiniones guardadas para esa persona. En esta versión de prueba, los aportes se guardan en este navegador y no se comparten automáticamente con otros dispositivos.</p>
+    </section>
+  </main>
+  <footer class="pie"><span>LOS OTROS / DERIVA DE PERCEPCIONES</span><span>Figueroa Quevedo | Rodriguez Pareja</span></footer>
+  <script src="js/participar.js"></script>
+</body>
+</html>
